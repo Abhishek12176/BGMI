@@ -70,6 +70,7 @@ game-website/
     |-- vite-env.d.ts
   |- .gitattributes
   |- .gitignore
+  |- .npmrc
   |- .prettierrc
   |- bun.lock
   |- eslint.config.js
