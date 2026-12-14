@@ -59,6 +59,7 @@ game-website/
       |--- navbar.tsx
       |--- rounded-corners.tsx
       |--- story.tsx
+      |--- trailer.tsx
     |-- constants/
       |--- index.ts
     |-- lib/
@@ -67,12 +68,14 @@ game-website/
     |-- index.css
     |-- main.tsx
     |-- vite-env.d.ts
+  |- .gitattributes
   |- .gitignore
   |- .prettierrc
   |- bun.lock
   |- eslint.config.js
   |- index.html
   |- netlify.toml
+  |- package-lock.json
   |- package.json
   |- postcss.config.mjs
   |- tsconfig.app.json
