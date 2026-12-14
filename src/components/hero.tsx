@@ -132,6 +132,8 @@ export const Hero = () => {
             src={getVideoSrc(currentIndex)}
             loop
             muted
+            playsInline
+            preload="metadata"
             id="next-video"
             className="absolute-center invisible absolute z-20 size-64 bg-black object-contain object-top"
             onLoadedData={handleVideoLoad}
@@ -144,6 +146,7 @@ export const Hero = () => {
             autoPlay
             loop
             muted
+            playsInline
             className="absolute top-0 left-0 size-full bg-black object-contain object-top"
             onLoadedData={handleVideoLoad}
           />

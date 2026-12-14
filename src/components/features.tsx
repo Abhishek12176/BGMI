@@ -61,6 +61,7 @@ const BentoCard = ({ src, title, description }: BentoCardProps) => {
         muted
         autoPlay
         playsInline
+        preload="metadata"
         className="absolute top-0 left-0 size-full object-cover object-center"
       />
 
@@ -152,6 +153,7 @@ export const Features = () => {
               muted
               autoPlay
               playsInline
+              preload="metadata"
               className="size-full object-cover object-center"
             />
           </BentoTilt>

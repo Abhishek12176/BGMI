@@ -98,6 +98,7 @@ export const Trailer = () => {
             muted={isMuted}
             controls
             playsInline
+            preload="metadata"
             className="size-full object-cover object-center"
           />
 
