@@ -50,12 +50,12 @@ export const Story = () => {
     <section id="story" className="min-h-dvh w-screen bg-black text-blue-50">
       <div className="flex size-full flex-col items-center py-10 pb-24">
         <p className="font-general text-sm uppercase md:text-[10px]">
-          the multiversal ip world
+          the frost &amp; titan realm
         </p>
 
         <div className="relative size-full">
           <AnimatedTitle containerClass="mt-5 pointer-events-none mix-blend-difference relative z-10">
-            {"The St<b>o</b>ry of <br /> a hidden real<b>m</b>"}
+            {"The St<b>o</b>ry of <br /> Fr<b>o</b>sthaven"}
           </AnimatedTitle>
 
           <div className="story-img-container">
@@ -67,9 +67,9 @@ export const Story = () => {
                   onMouseUp={handleMouseLeave}
                   onMouseEnter={handleMouseLeave}
                   onMouseMove={handleMouseMove}
-                  src="/img/entrance.webp"
-                  alt="Entrance"
-                  className="object-contain"
+                  src="/img/event 2.jpg.jpeg"
+                  alt="Frost Dragon Event"
+                  className="size-full object-cover"
                 />
               </div>
             </div>
@@ -81,12 +81,21 @@ export const Story = () => {
         <div className="-mt-80 flex w-full justify-center md:me-44 md:-mt-64 md:justify-end">
           <div className="flex h-full w-fit flex-col items-center md:items-start">
             <p className="font-circular-web mt-3 max-w-sm text-center text-violet-50 md:text-start">
-              Where realms converge, lies Zentry the boundless pillar. Discover
-              its secrets and shape your fate amidst infinite opportunities.
+              Where icy dragons and ancient titans clash across frozen
+              battlegrounds. Drop in, master the storm, and claim victory with
+              your squad.
             </p>
 
-            <Button id="realm-button" containerClass="mt-5">
-              Discover Prologue
+            <Button
+              id="realm-button"
+              containerClass="mt-5"
+              onClick={() => {
+                document
+                  .getElementById("nexus")
+                  ?.scrollIntoView({ behavior: "smooth" });
+              }}
+            >
+              Explore Events
             </Button>
           </div>
         </div>

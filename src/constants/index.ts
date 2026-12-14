@@ -1,54 +1,67 @@
-import { FaDiscord, FaTwitch, FaYoutube } from "react-icons/fa";
+import {
+  FaDiscord,
+  FaFacebook,
+  FaInstagram,
+  FaRedditAlien,
+  FaYoutube,
+} from "react-icons/fa";
 import { FaXTwitter } from "react-icons/fa6";
 
 export const NAV_ITEMS = [
-  { label: "TRAILER", href: "#hero" },
-  { label: "About", href: "#about" },
-  { label: "Nexus", href: "#nexus" },
+  { label: "TRAILER", href: "#trailer" },
+  { label: "Events", href: "#about" },
+  { label: "Modes", href: "#nexus" },
   { label: "Story", href: "#story" },
-  { label: "Contact", href: "#contact" },
+  { label: "Squad", href: "#contact" },
 ] as const;
 
 export const LINKS = {
-  sourceCode: "https://github.com/sanidhyy/game-website",
+  sourceCode: "https://github.com/Abhishek12176/BGMI",
 } as const;
 
 export const SOCIAL_LINKS = [
   {
-    href: "https://discord.com",
-    icon: FaDiscord,
+    label: "Instagram",
+    href: "https://www.instagram.com/battlegroundsmobilein_official?knvt=MWI4dWQ1OTl2NjAzZA==",
+    icon: FaInstagram,
   },
   {
-    href: "https://x.com/_sanidhyy",
-    icon: FaXTwitter,
-  },
-  {
-    href: "https://youtube.com",
+    label: "YouTube",
+    href: "https://youtube.com/@battlegroundsmobile_in?si=3LDv9GpEvaxmICLX",
     icon: FaYoutube,
   },
   {
-    href: "https://twitch.com",
-    icon: FaTwitch,
+    label: "X (Twitter)",
+    href: "https://x.com/BattleGroundsmi",
+    icon: FaXTwitter,
+  },
+  {
+    label: "Facebook",
+    href: "https://www.facebook.com/share/1ALQjLZWoi/",
+    icon: FaFacebook,
+  },
+  {
+    label: "Discord",
+    href: "https://discord.com/invite/battlegroundsmobilein",
+    icon: FaDiscord,
+  },
+  {
+    label: "Reddit",
+    href: "https://www.reddit.com/r/BGMI/",
+    icon: FaRedditAlien,
   },
 ] as const;
 
 export const VIDEO_LINKS = {
-  feature1:
-    "https://93w95scdts.ufs.sh/f/AOfILeWJzqCc56aV03LYRyJDZsOPGdFTt0lQuHLkeqjKCao1",
-  feature2:
-    "https://93w95scdts.ufs.sh/f/AOfILeWJzqCclcn5JiTo8NUtBfpgkOmXZ2CT3DjMr19Yqlac",
-  feature3:
-    "https://93w95scdts.ufs.sh/f/AOfILeWJzqCcbZvH6O7fXDrfMZ6S457EQsgoxTCIz1kjlnVd",
-  feature4:
-    "https://93w95scdts.ufs.sh/f/AOfILeWJzqCcSrGHFCyiMbxBtTacUmFzn4dZpwVYNfvR6WLg",
-  feature5:
-    "https://93w95scdts.ufs.sh/f/AOfILeWJzqCc1qT68sSEu6tgkCBNP3FH45AUe70hrbTaxYDm",
-  hero1:
-    "https://93w95scdts.ufs.sh/f/AOfILeWJzqCc5wEKtxLYRyJDZsOPGdFTt0lQuHLkeqjKCao1",
-  hero2:
-    "https://93w95scdts.ufs.sh/f/AOfILeWJzqCcLjP2Y7QEQuN5THDwzeBx4OvmaFZjP6ysCKk3",
-  hero3:
-    "https://93w95scdts.ufs.sh/f/AOfILeWJzqCcpmpmzmuj1IHWSEokgRuN2hMcUpBq0xQery3i",
-  hero4:
-    "https://93w95scdts.ufs.sh/f/AOfILeWJzqCcpB0GHsouj1IHWSEokgRuN2hMcUpBq0xQery3",
+  feature1: "/videos/feature-1.mp4",
+  feature2: "/videos/Feature -2.mp4",
+  feature3: "/videos/Feature -3.mp4",
+  feature4: "/videos/Feature -1.mp4",
+  feature5: "/videos/Hero-4.mp4",
+  hero1: "/videos/Hero-1.mp4",
+  hero2: "/videos/Hero-2.mp4",
+  hero3: "/videos/Trailer-1.mp4",
+  hero4: "/videos/Hero-4.mp4",
+  trailer1: "/videos/Trailer-1.mp4",
+  trailer2: "/videos/Trailer-2.webm",
 };

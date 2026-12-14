@@ -60,14 +60,17 @@ const BentoCard = ({ src, title, description }: BentoCardProps) => {
         loop
         muted
         autoPlay
+        playsInline
         className="absolute top-0 left-0 size-full object-cover object-center"
       />
+
+      <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-black/75 via-black/20 to-black/40" />
 
       <div className="relative z-10 flex size-full flex-col justify-between p-5 text-blue-50">
         <div>
           <h1 className="bento-title special-font">{title}</h1>
           {description && (
-            <p className="tetx-xl mt-3 max-w-64 md:text-base">{description}</p>
+            <p className="mt-3 max-w-64 text-sm md:text-base">{description}</p>
           )}
         </div>
       </div>
@@ -81,86 +84,86 @@ export const Features = () => {
       <div className="container mx-auto px-3 md:px-10">
         <div className="px-5 py-32">
           <p className="font-circular-web text-lg text-blue-50">
-            Into the Metagame Layer
+            Into the Battlegrounds
           </p>
 
           <p className="font-circular-web max-w-md text-lg text-blue-50 opacity-50">
-            Immerse yourself in a rich and ever-expanding universe where a
-            vibrant array of products converge into an interconnected overlay
-            experience on your world.
+            Explore iconic maps, mythic X-Suits, intense Arena modes, and
+            legendary crossover events built for mobile champions.
           </p>
         </div>
 
-        <BentoTilt className="border-hsla relative mb-7 h-96 w-full overflow-hidden rounded-md md:h-[65vh]">
+        <BentoTilt className="border-hsla relative mb-7 aspect-video w-full overflow-hidden rounded-md md:h-[70vh]">
           <BentoCard
             src={VIDEO_LINKS.feature1}
             title={
               <>
-                radia<b>n</b>t
+                Er<b>a</b>ngel
               </>
             }
-            description="A cross-platform metagame app, turning your activities across Web2 and Web3 games into a rewarding adventure."
+            description="The iconic 8x8 km battleground where squads drop, loot, and fight for the Winner Winner Chicken Dinner."
           />
         </BentoTilt>
 
         <div
           id="nexus"
-          className="grid h-[135vh] grid-cols-2 grid-rows-3 gap-7"
+          className="grid grid-cols-1 gap-7 md:grid-cols-2"
         >
-          <BentoTilt className="bento-tilt_1 row-span-1 md:col-span-1 md:row-span-2">
+          <BentoTilt className="border-hsla relative aspect-video w-full overflow-hidden rounded-md transition-transform duration-300 ease-out">
             <BentoCard
               src={VIDEO_LINKS.feature2}
               title={
                 <>
-                  zig<b>m</b>a
+                  X-S<b>u</b>its
                 </>
               }
-              description="An anime and gaming-inspired NFT collection - the IP primed for expansion."
+              description="Unlock mythic upgradable outfits, dazzling entry emotes, and rare weapon finishes."
             />
           </BentoTilt>
 
-          <BentoTilt className="bento-tilt_1 row-span-1 ms-32 md:col-span-1 md:ms-0">
+          <BentoTilt className="border-hsla relative aspect-video w-full overflow-hidden rounded-md transition-transform duration-300 ease-out">
             <BentoCard
               src={VIDEO_LINKS.feature3}
               title={
                 <>
-                  n<b>e</b>xus
+                  Cl<b>a</b>n Wars
                 </>
               }
-              description="A gamified social hub, adding a new dimension of play to social interaction for Web3 communities."
+              description="Team up with your squad in ranked matches, custom rooms, and high-stakes tournaments."
             />
           </BentoTilt>
 
-          <BentoTilt className="bento-tilt_1 me-14 md:col-span-1 md:me-0">
+          <BentoTilt className="border-hsla relative aspect-video w-full overflow-hidden rounded-md transition-transform duration-300 ease-out">
             <BentoCard
               src={VIDEO_LINKS.feature4}
               title={
                 <>
-                  az<b>u</b>l
+                  M<b>y</b>thic Forge
                 </>
               }
-              description="A cross-world AI Agent - elevating your gameplay to be more fun and productive."
+              description="Wield legendary gun skins and mystical hero sets forged for the final zone."
             />
           </BentoTilt>
 
-          <BentoTilt className="bento-tilt_2">
-            <div className="flex size-full flex-col justify-between bg-violet-300 p-5">
-              <h1 className="bento-title special-font max-w-64 text-black">
-                M<b>o</b>re co<b>m</b>ing so<b>o</b>n!
-              </h1>
-
-              <TiLocationArrow className="m-5 scale-[5] self-end" />
-            </div>
-          </BentoTilt>
-
-          <BentoTilt className="bento-tilt_2">
+          <BentoTilt className="border-hsla relative aspect-video w-full overflow-hidden rounded-md transition-transform duration-300 ease-out">
             <video
               src={VIDEO_LINKS.feature5}
               loop
               muted
               autoPlay
+              playsInline
               className="size-full object-cover object-center"
             />
+          </BentoTilt>
+
+          <BentoTilt className="relative overflow-hidden rounded-md transition-transform duration-300 ease-out md:col-span-2">
+            <div className="flex size-full min-h-44 flex-col justify-between bg-violet-300 p-6 md:flex-row md:items-center">
+              <h1 className="bento-title special-font max-w-md text-black">
+                M<b>o</b>re ev<b>e</b>nts so<b>o</b>n!
+              </h1>
+
+              <TiLocationArrow className="m-5 scale-[4] self-end md:self-center" />
+            </div>
           </BentoTilt>
         </div>
       </div>

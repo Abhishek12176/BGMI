@@ -5,6 +5,7 @@ import { Footer } from "@/components/footer";
 import { Hero } from "@/components/hero";
 import { Navbar } from "@/components/navbar";
 import { Story } from "@/components/story";
+import { Trailer } from "@/components/trailer";
 
 const App = () => {
   return (
@@ -13,6 +14,7 @@ const App = () => {
 
       <main>
         <Hero />
+        <Trailer />
         <About />
         <Features />
         <Story />

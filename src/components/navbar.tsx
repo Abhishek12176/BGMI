@@ -62,15 +62,24 @@ export const Navbar = () => {
         <nav className="flex size-full items-center justify-between p-4">
           <div className="flex items-center gap-7">
             <a href="#hero" className="transition hover:opacity-75">
-              <img src="/img/logo.png" alt="Logo" className="w-10" />
+              <img
+                src="/img/Logo.jpg.jpeg"
+                alt="BGMI Logo"
+                className="h-9 w-auto rounded-md bg-white object-contain px-2 py-0.5"
+              />
             </a>
 
             <Button
               id="product-button"
               rightIcon={TiLocationArrow}
               containerClass="bg-blue-50 md:flex hidden items-center justify-center gap-1"
+              onClick={() => {
+                document
+                  .getElementById("about")
+                  ?.scrollIntoView({ behavior: "smooth" });
+              }}
             >
-              Products
+              Events
             </Button>
           </div>
 
