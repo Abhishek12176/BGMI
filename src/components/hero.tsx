@@ -41,6 +41,11 @@ export const Hero = () => {
     if (loadedVideos >= 2) setIsLoading(false);
   }, [loadedVideos]);
 
+  useEffect(() => {
+    const timeout = setTimeout(() => setIsLoading(false), 3000);
+    return () => clearTimeout(timeout);
+  }, []);
+
   useGSAP(
     () => {
       if (hasClicked) {
